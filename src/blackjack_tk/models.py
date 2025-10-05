@@ -4,7 +4,6 @@ from dataclasses import dataclass
 from random import shuffle
 from typing import List, Sequence
 
-
 SUITS: Sequence[str] = ("♠", "♥", "♦", "♣")
 RANKS: Sequence[str] = ("A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K")
 RANK_VALUES: dict[str, int] = {

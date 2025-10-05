@@ -1,4 +1,4 @@
-from blackjack_tk.models import Hand, Card
+from blackjack_tk.models import Card, Hand
 
 
 def test_ace_adjusts_down() -> None:
@@ -6,7 +6,7 @@ def test_ace_adjusts_down() -> None:
     h.add(Card("A", "♠"))
     h.add(Card("K", "♦"))
     h.add(Card("5", "♣"))
-    assert h.total() == 16 
+    assert h.total() == 16
 
 
 def test_blackjack_two_cards() -> None:

@@ -3,8 +3,8 @@ from __future__ import annotations
 import tkinter as tk
 from tkinter import ttk
 
-from .views.menu import MenuFrame
 from .views.game import GameFrame
+from .views.menu import MenuFrame
 
 
 def main() -> None:

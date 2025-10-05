@@ -9,10 +9,13 @@ A simple Blackjack game with a Tkinter UI.
 ## Quick start (no install)
 
 Run with the provided launcher (auto-creates venv and runs the app):
+Run the powershell script
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\run.ps1
 ```
+
+or double click on the `run.ps1` file.
 
 ## Setup (Windows)
 
